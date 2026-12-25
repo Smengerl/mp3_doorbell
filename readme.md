@@ -59,7 +59,7 @@ If you have the capabilities to print in multiple colors, you can optionally pri
 Shared for all modesl:
 | Filename                     | Thumbnail                                    | Required |
 | ---------------------------- | -------------------------------------------- | -------- |
-| `./print/shared_parts/sidewall.stl`       | <img src="./print/shared_parts/rendering/sidewall.png" /> | 1        |
+| `./print/shared_parts/Sidewall.stl`       | <img src="./print/shared_parts/rendering/sidewall.png" /> | 1        |
 | `./print/shared_parts/hook.stl`           | <img src="./print/shared_parts/rendering/hook.png" />     | 1        |
 
 
@@ -68,9 +68,9 @@ ESP doorbell
 | ---------------------------- | ------------------------------------------------- | -------- |
 | `./print/doorbell/case.stl`           | <img src="./print/doorbell/rendering/case.png" />          | SD card version |
 | `./print/doorbell/case_no_sd.stl`     | <img src="./print/doorbell/rendering/case_no_sd.png" />    | No SD card version |
-| `./print/doorbell/label.stl`          | <img src="./print/doorbell/rendering/label.png" />         | optional |
-| `./print/doorbell/label_top.stl`      | <img src="./print/doorbell/rendering/label_top.png" />     | optional |
-| `./print/doorbell/label_bottom.stl`   | <img src="./print/doorbell/rendering/label_bottom.png" />  | optional |
+| `./print/doorbell/Label.stl`          | <img src="./print/doorbell/rendering/label.png" />         | optional |
+| `./print/doorbell/Label_Top.stl`      | <img src="./print/doorbell/rendering/label_top.png" />     | optional |
+| `./print/doorbell/Label_Bottom.stl`   | <img src="./print/doorbell/rendering/label_bottom.png" />  | optional |
 
 
 5V power supply:
@@ -87,6 +87,52 @@ Printer settings:
 - Orientation: Print parts as shown in the thumbnails.
 - Supports: Not required unless for the ESP mounting tips (use paint-on supports in your slicer).
 - Rafts/Brims: Not required.
+
+### Print time and material
+
+**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG, 15 % grid infill, no supports. `hook.stl` is unchanged and not pre-oriented: follow the orientation column.
+
+The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
+
+**Doorbell, SD card version**
+
+| Part | On the print bed | Qty | Orientation | Time each | Weight each |
+| ---- | ---------------- | --- | ----------- | --------- | ----------- |
+| `case.stl` | <img src="print/doorbell/rendering/case.png" width="200"/> | 1 | as loaded | 1 h 30 min | 27 g |
+| `Sidewall.stl` | <img src="print/shared_parts/rendering/sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.6 g |
+| `hook.stl` | <img src="print/shared_parts/rendering/hook.png" width="200"/> | 1 | −Y up | 10 min | 1.1 g |
+| **Total** | | | | **1 h 55 min** | **34 g** |
+
+**Doorbell without SD card (instead of case)**
+
+| Part | On the print bed | Qty | Orientation | Time each | Weight each |
+| ---- | ---------------- | --- | ----------- | --------- | ----------- |
+| `case_no_sd.stl` | <img src="print/doorbell/rendering/case_no_sd.png" width="200"/> | 1 | as loaded | 1 h 26 min | 27 g |
+
+**Doorbell labels, optional**
+
+| Part | On the print bed | Qty | Orientation | Time each | Weight each |
+| ---- | ---------------- | --- | ----------- | --------- | ----------- |
+| `Label.stl` | <img src="print/doorbell/rendering/label.png" width="200"/> | 1 | as loaded | 8 min | 1.3 g |
+| `Label_Top.stl` | <img src="print/doorbell/rendering/label_top.png" width="200"/> | 1 | as loaded | 9 min | 0.7 g |
+| `Label_Bottom.stl` | <img src="print/doorbell/rendering/label_bottom.png" width="200"/> | 1 | as loaded | 8 min | 0.8 g |
+
+**5V power supply**
+
+| Part | On the print bed | Qty | Orientation | Time each | Weight each |
+| ---- | ---------------- | --- | ----------- | --------- | ----------- |
+| `power_supply.stl` | <img src="print/power_supply/rendering/power_supply.png" width="200"/> | 1 | as loaded | 55 min | 19 g |
+| `Sidewall.stl` | <img src="print/shared_parts/rendering/sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.6 g |
+| `hook.stl` | <img src="print/shared_parts/rendering/hook.png" width="200"/> | 1 | −Y up | 10 min | 1.1 g |
+| **Total** | | | | **1 h 19 min** | **26 g** |
+
+**Power supply labels, optional**
+
+| Part | On the print bed | Qty | Orientation | Time each | Weight each |
+| ---- | ---------------- | --- | ----------- | --------- | ----------- |
+| `power_supply_label_main.stl` | <img src="print/power_supply/rendering/power_supply_label_main.png" width="200"/> | 1 | as loaded | 7 min | 0.6 g |
+| `power_supply_label_top.stl` | <img src="print/power_supply/rendering/power_supply_label_top.png" width="200"/> | 1 | as loaded | 7 min | 0.4 g |
+| `power_supply_label_bottom.stl` | <img src="print/power_supply/rendering/power_supply_label_bottom.png" width="200"/> | 1 | as loaded | 7 min | 0.4 g |
 
 ### Assembly
 
