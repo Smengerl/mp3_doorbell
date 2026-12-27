@@ -56,7 +56,7 @@ If you have the capabilities to print in multiple colors, you can optionally pri
 ### 3D-Printed Parts
 
 
-Shared for all modesl:
+Shared for all models:
 | Filename                     | Thumbnail                                    | Required |
 | ---------------------------- | -------------------------------------------- | -------- |
 | `./print/shared_parts/Sidewall.stl`       | <img src="./print/shared_parts/rendering/sidewall.png" /> | 1        |
@@ -148,7 +148,7 @@ The STL files are already turned into print orientation: load them as they are (
 If you want the user to be able to change the doorbell sound at runtime without recompiling, please build the variant with SD card (ESP doorbell I), otherwise build the simpler variant (ESP doorbell II). Further below I will show how the variant without SD card can be modified to use streamed doorbell sound.
 
 All external connection are done via the screw connectors:
-- Power supply is 5V DC and can be optionally build using the parts described herein (Be cautios, this is dangerous voltage level!). If you want to be on the safe side, buy a suitable standard DIN rail power supply from the shelf. Do not use your old fashioned bell transformer as this is AC!
+- Power supply is 5V DC and can be optionally build using the parts described herein (Be cautious, this is dangerous mains voltage! Print this enclosure in PETG, not PLA, which softens with heat.). If you want to be on the safe side, buy a suitable standard DIN rail power supply from the shelf. Do not use your old fashioned bell transformer as this is AC!
 - Can be connected directly to a single 8 Ohm speaker for output. No further amp required, also no resistors for volume regulation as output volume is controlled via SW.
 - The bell button is a simple closing contact to ground with internal pullup.
 - Optionally, an LED can be attached via GPIO output connected to ground, e.g. to light up the bell button at night. Please note that this is directly connected to GPIO of the ESP, so 5V don't draw too much current (should be sufficient for up to 4 standard LEDs though)!
@@ -180,7 +180,7 @@ Make sure to establish the following connections within the housing between ESP,
 
 
 
-### ESP doorbell II (No SD card: build-in ringtone or streaming audio):
+### ESP doorbell II (No SD card: built-in ringtone or streaming audio):
 
 | Unit price | Quantity | Partname | Example | Notes |
 | ---------- | -------- | -------- | ------- | ----- |
@@ -216,7 +216,7 @@ Make sure to establish the following connections within the housing between ESP,
 
 ## Usage
 
-- Click in to DIN rain and secure via the hook
+- Click onto the DIN rail and secure via the hook
 - Once powered on, adopt the device via ESP home
 - Adapt it to your usage scenarios via home assistant (see examples below)
 
@@ -225,7 +225,7 @@ Before flashing, copy [`esphome_src/secrets.yaml.example`](./esphome_src/secrets
 
 ### MP3 doorbell
 
-This most simple doorbell uses a build-in soundfile as ringtone. It's robust and has low latency as it the doorbell functionality works independently of Home Assistant. However, it also exposes entities for optional further automation.
+This most simple doorbell uses a built-in sound file as ringtone. It's robust and has low latency as the doorbell functionality works independently of Home Assistant. However, it also exposes entities for optional further automation.
 
 This requires the box without SD card (ESP doorbell II).
 
@@ -245,7 +245,7 @@ The device configs are split into small packages under `./esphome_src/doorbell_p
 
 ### MP3 doorbell with SD card ringtones
 
-This more advanced doorbell allows the user to provide their own ringtones via SD card. It's also robust and has low latency as it the doorbell functionality works independently of Home Assistant. However, it also exposes entities for optional further automation and allows to remote control the doorbell's audio player.
+This more advanced doorbell allows the user to provide their own ringtones via SD card. It's also robust and has low latency as the doorbell functionality works independently of Home Assistant. However, it also exposes entities for optional further automation and allows to remote control the doorbell's audio player.
 
 This requires the box with SD card (ESP doorbell I).
 
@@ -260,7 +260,7 @@ Features:
 Find the sourcecode here: `./esphome_src/doorbell-sound-sd-card.yaml`
 
 Note: 
-- DF player only supports certain SD cards and requires it to be formated in the right file system. See DF player documentation for details. 
+- DF player only supports certain SD cards and requires it to be formatted in the right file system. See DF player documentation for details. 
 - DF player plays the MP3 files on the SD card by the order of the FAT entry. Advising the player to play file #3 plays the third file that was written to the sd card - no matter of its filename or folder location.
 - Most of the DF players I bought have robustness issues as I saw them not responding every couple of months - pretty bad for a doorbell. Ejecting and reinserting the SD card seem to always fix the issue. 
 
@@ -302,7 +302,7 @@ Please don't describe their clothing.
 Please tell me if there is no one but there is a parcel or other item that they left at the door.
 ```
 
-Example automation that uses this prompt and embedds it into a fully automated flow triggered when the doorbell is rung:
+Example automation that uses this prompt and embeds it into a fully automated flow triggered when the doorbell is rung:
 ```yaml
 triggers:
 - trigger: state
@@ -380,7 +380,7 @@ variables:
 mode: parallel
 max: 10
 ```
-Note that his uses helper scripts not shown here to create and uptate push notification to mobile devices
+Note that this uses helper scripts, not shown here, to create and update push notifications on mobile devices
 
 
 
@@ -393,21 +393,19 @@ For this, you can add to your SD card suitable sound effects or even prepare TTS
 
 ```yaml
 triggers:
-- entity_id:
-- binary_sensor.doorstate_frontdoor_contact
-to: 'on'
-id: start
-for:
-    hours: 0
-    minutes: 0
-    seconds: 5
-from: 'off'
-trigger: state
+  - trigger: state
+    entity_id:
+      - binary_sensor.doorstate_frontdoor_contact
+    from: 'off'
+    to: 'on'
+    for:
+      seconds: 5
+    id: start
 conditions: []
 actions:
-- action: esphome.doorbell_sound_dfplayer_play
-data:
-    file: 46
+  - action: esphome.doorbell_sound_dfplayer_play
+    data:
+      file: 46
 mode: single
 ```
 
@@ -428,7 +426,7 @@ This project is licensed under the Creative Commons Attribution-ShareAlike 4.0 I
 
 ## Authors
 
-- Simon Gerlach <https://github.com/Smenger>
+- Simon Gerlach <https://github.com/Smengerl>
 
 ---
 
