@@ -59,7 +59,7 @@ If you have the capabilities to print in multiple colors, you can optionally pri
 Shared for all models:
 | Filename                     | Thumbnail                                    | Required |
 | ---------------------------- | -------------------------------------------- | -------- |
-| `./print/shared_parts/Sidewall.stl`       | <img src="./print/shared_parts/rendering/sidewall.png" /> | 1        |
+| `./print/shared_parts/Sidewall.stl`       | <img src="./print/shared_parts/rendering/Sidewall.png" /> | 1        |
 | `./print/shared_parts/hook.stl`           | <img src="./print/shared_parts/rendering/hook.png" />     | 1        |
 
 
@@ -68,9 +68,9 @@ ESP doorbell
 | ---------------------------- | ------------------------------------------------- | -------- |
 | `./print/doorbell/case.stl`           | <img src="./print/doorbell/rendering/case.png" />          | SD card version |
 | `./print/doorbell/case_no_sd.stl`     | <img src="./print/doorbell/rendering/case_no_sd.png" />    | No SD card version |
-| `./print/doorbell/Label.stl`          | <img src="./print/doorbell/rendering/label.png" />         | optional |
-| `./print/doorbell/Label_Top.stl`      | <img src="./print/doorbell/rendering/label_top.png" />     | optional |
-| `./print/doorbell/Label_Bottom.stl`   | <img src="./print/doorbell/rendering/label_bottom.png" />  | optional |
+| `./print/doorbell/Label.stl`          | <img src="./print/doorbell/rendering/Label.png" />         | optional |
+| `./print/doorbell/Label_Top.stl`      | <img src="./print/doorbell/rendering/Label_Top.png" />     | optional |
+| `./print/doorbell/Label_Bottom.stl`   | <img src="./print/doorbell/rendering/Label_Bottom.png" />  | optional |
 
 
 5V power supply:
@@ -90,7 +90,7 @@ Printer settings:
 
 ### Print time and material
 
-**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG, 15 % grid infill, no supports. `hook.stl` is unchanged and not pre-oriented: follow the orientation column.
+**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG, 15 % grid infill, no supports.
 
 The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
 
@@ -101,8 +101,8 @@ The STL files are already turned into print orientation: load them as they are (
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
 | `case.stl` | <img src="print/doorbell/rendering/case.png" width="200"/> | 1 | as loaded | 1 h 30 min | 27 g |
-| `Sidewall.stl` | <img src="print/shared_parts/rendering/sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.6 g |
-| `hook.stl` | <img src="print/shared_parts/rendering/hook.png" width="200"/> | 1 | −Y up | 10 min | 1.1 g |
+| `Sidewall.stl` | <img src="print/shared_parts/rendering/Sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.6 g |
+| `hook.stl` | <img src="print/shared_parts/rendering/hook.png" width="200"/> | 1 | as loaded | 10 min | 1.1 g |
 | **Total** | | | | **1 h 55 min** | **34 g** |
 
 **Doorbell without SD card (instead of case)**
@@ -115,17 +115,17 @@ The STL files are already turned into print orientation: load them as they are (
 
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
-| `Label.stl` | <img src="print/doorbell/rendering/label.png" width="200"/> | 1 | as loaded | 8 min | 1.3 g |
-| `Label_Top.stl` | <img src="print/doorbell/rendering/label_top.png" width="200"/> | 1 | as loaded | 9 min | 0.7 g |
-| `Label_Bottom.stl` | <img src="print/doorbell/rendering/label_bottom.png" width="200"/> | 1 | as loaded | 8 min | 0.8 g |
+| `Label.stl` | <img src="print/doorbell/rendering/Label.png" width="200"/> | 1 | as loaded | 8 min | 1.3 g |
+| `Label_Top.stl` | <img src="print/doorbell/rendering/Label_Top.png" width="200"/> | 1 | as loaded | 8 min | 0.7 g |
+| `Label_Bottom.stl` | <img src="print/doorbell/rendering/Label_Bottom.png" width="200"/> | 1 | as loaded | 8 min | 0.8 g |
 
 **5V power supply**
 
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
 | `power_supply.stl` | <img src="print/power_supply/rendering/power_supply.png" width="200"/> | 1 | as loaded | 55 min | 19 g |
-| `Sidewall.stl` | <img src="print/shared_parts/rendering/sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.6 g |
-| `hook.stl` | <img src="print/shared_parts/rendering/hook.png" width="200"/> | 1 | −Y up | 10 min | 1.1 g |
+| `Sidewall.stl` | <img src="print/shared_parts/rendering/Sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.6 g |
+| `hook.stl` | <img src="print/shared_parts/rendering/hook.png" width="200"/> | 1 | as loaded | 10 min | 1.1 g |
 | **Total** | | | | **1 h 19 min** | **26 g** |
 
 **Power supply labels, optional**
@@ -138,9 +138,26 @@ The STL files are already turned into print orientation: load them as they are (
 
 ### Assembly
 
-- Use hot glue to secure all electronic components (e.g., screw terminals, ESP32, DF Player) inside the housing after you have done the wiring.
-- Attach the side wall to the base using six M3 5mm screws.
-- Mount the case on the DIN rail and secure it with the hook.
+You need six M3 × 5 mm screws with a pan or cylinder head per case. Do not use longer ones: next to the SD card slot the screw ends flush with the chamber of the DF Player.
+
+1. Put the electronics into the case:
+   - ESP32: onto the four pins, USB socket towards the opening in the front.
+   - Screw terminals: into the shafts at both ends, screws towards the round holes, wire openings towards the slots.
+   - SD card version: DF Player into the chamber behind the card slot.
+   - Version without SD card: MAX98357A into the frame on the floor, onto the two pins.
+   - Power supply: the two USB-C sockets into the pockets in the front, the 5V module into the free space behind.
+2. Do the wiring, see [Electronics](#electronics). Test the doorbell with 5V before you close it.
+3. Secure all electronic components with hot glue.
+4. Attach the side wall to the case using the six screws. They cut their thread into the plastic: tighten them by hand only.
+5. Push the hook into its channel, mount the case on the DIN rail and secure it with the hook.
+
+| Doorbell with SD card | Doorbell without SD card | 5V power supply |
+| :---: | :---: | :---: |
+| <img src="./print/doorbell/rendering/doorbell_open.png" width="280" alt="Doorbell with ESP32, DF Player and screw terminals"> | <img src="./print/doorbell/rendering/doorbell_no_sd_open.png" width="280" alt="Doorbell with ESP32, MAX98357A and screw terminals"> | <img src="./print/power_supply/rendering/power_supply_open.png" width="280" alt="Power supply with 5V module, USB-C sockets and screw terminals"> |
+
+The pictures show simplified parts without wires.
+
+**Warning:** The power supply works with 230V mains voltage. Never connect it to the mains while the case is open, and leave the mains connection to a qualified electrician. The schematic has no protection on the mains side yet, see [issue 7](https://github.com/Smengerl/mp3_doorbell/issues/7).
 
 
 ## Electronics
@@ -162,7 +179,7 @@ All external connection are done via the screw connectors:
 | 2 USD | 1 | DF Player mini | <a href="https://de.aliexpress.com/item/1005006263283726.html">AliExpress</a> |  |
 | 1 USD | 2 | 6 pin screw terminal | <a href="https://de.aliexpress.com/item/1005006642865467.html">AliExpress</a> | 5mm pitch |
 | 3 USD | 1 | micro SD card | | Required to provide MP3 files. Check DF player specs to pick the right card, e.g. max capacity |
-| use your home installation | 1 | 8 Ohm Speaker | dismantle this one from <a href="https://de.aliexpress.com/item/33042023659.html?spm=a2g0o.order_list.order_list_main.478.499c5c5f3pOQDE&gatewayAdapt=glo2deu">AliExpress</a> |
+| use your home installation | 1 | 8 Ohm Speaker | dismantle this one from <a href="https://de.aliexpress.com/item/33042023659.html?spm=a2g0o.order_list.order_list_main.478.499c5c5f3pOQDE&gatewayAdapt=glo2deu">AliExpress</a> | |
 | use your home installation | 1 | Doorbell button | <a href="https://de.aliexpress.com/item/1005004920346156.html">AliExpress</a> | consider using button including 5V LED lighting |
 
 ESP doorbell I (SD card/DF player):
@@ -187,7 +204,7 @@ Make sure to establish the following connections within the housing between ESP,
 | 5 USD | 1 | ESP32 Dev Module | <a href="https://de.aliexpress.com/item/1005006336964908.html">AliExpress</a> | Case designed for WROOM USB-C type |
 | 1 USD | 1 | MAX98357A I2S Amplifier | <a href="https://de.aliexpress.com/item/1005008814235354.html">AliExpress</a> | |
 | 1 USD | 2 | 6 pin screw terminal | <a href="https://de.aliexpress.com/item/1005006642865467.html">AliExpress</a> | 5mm pitch |
-| use your home installation | 1 | 8 Ohm Speaker | dismantle this one from <a href="https://de.aliexpress.com/item/33042023659.html?spm=a2g0o.order_list.order_list_main.478.499c5c5f3pOQDE&gatewayAdapt=glo2deu">AliExpress</a> |
+| use your home installation | 1 | 8 Ohm Speaker | dismantle this one from <a href="https://de.aliexpress.com/item/33042023659.html?spm=a2g0o.order_list.order_list_main.478.499c5c5f3pOQDE&gatewayAdapt=glo2deu">AliExpress</a> | |
 | use your home installation | 1 | Doorbell button | <a href="https://de.aliexpress.com/item/1005004920346156.html">AliExpress</a> | consider using button including 5V LED lighting |
 
 Make sure to establish the following connections within the housing between ESP, I2S amplifier and terminals:
@@ -207,7 +224,7 @@ Make sure to establish the following connections within the housing between ESP,
 | Unit price | Quantity | Partname | Example | Notes |
 | ---------- | -------- | -------- | ------- | ----- |
 | 1 USD | 2 | 2 pin screw terminal | <a href="https://de.aliexpress.com/item/1005006642865467.html">AliExpress</a> | 5mm pitch |
-| 2 USD | 1 | 5V power supply | <a href="https://de.aliexpress.com/item/1005005021311232.html">AliExpress</a> |  |
+| 2 USD | 1 | 5V power supply module | | The former link is dead. The space in the case was checked with a module of 34 × 20 × 15 mm, for example Hi-Link HLK-PM01 |
 | 1 USD | 2 | USB connector | <a href="https://de.aliexpress.com/item/1005005776162012.html">AliExpress</a> |  |
 
 
@@ -418,6 +435,7 @@ mode: single
 ## Development
 
 Contributions are welcome.  
+The STL files, part pictures and renderings are exported from the Fusion designs with my [AutoExporter](https://github.com/Smengerl/fusion-exporter), see `CLAUDE.md`.  
 See `CONTRIBUTING.md` for details and follow the `CODE_OF_CONDUCT.md` when contributing.
 
 ## License
