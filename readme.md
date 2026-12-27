@@ -94,6 +94,8 @@ Printer settings:
 
 The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
 
+**Slice all labels with *Wall generator: Arachne*.** The strokes of the raised text are thinner than one line of a 0.4 mm nozzle. With *Classic*, the default of the Bambu Studio profile *0.20mm Standard* for the H2D, most of the text is missing on `Label.stl`, `power_supply_label_main.stl` and `power_supply_label_top.stl`. Time and weight stay practically the same. Checked in the slicer, not test printed.
+
 **Doorbell, SD card version**
 
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
