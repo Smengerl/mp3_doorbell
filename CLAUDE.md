@@ -49,8 +49,9 @@ cp $T/esp/png/{case,case_no_sd,Label,Label_Top,Label_Bottom}.png $T/esp/renderin
 - `hook` is a solid rebuilt from the old mesh with the same corner points. The mesh is still in the designs, hidden. `_hook` in
   the doorbell design is a copy for the pictures: change both.
 - Excluded from print: everything with a leading `_`.
-- The electronics are simplified. From data: ESP32 board 28.2 x 51.8 mm, DF Player 20.5 x 20.5 mm, MAX98357A 19.4 x 17.8 mm, 5V module
-  34 x 20 mm. Assumed: height of the 5V module (15 mm), screw terminals (7.6 x 10 mm, 5 mm pitch), USB-C boards
+- Fuse and varistor of the power supply are not in the model. The warning about them belongs in `readme.md`, not in the model.
+- The electronics are simplified. From data: ESP32 board 28.2 x 51.8 mm, DF Player 20.5 x 20.5 mm, MAX98357A 19.4 x 17.8 mm, board of
+  the 5V module 23.5 x 15.2 mm. Assumed: size and height of the parts on the 5V module (after photos of the shop), screw terminals (7.6 x 10 mm, 5 mm pitch), USB-C boards
   (12 x 14.6 mm), heights and small components.
 - The ESP32 sits 1.1 mm in front of the end of its four posts, so that its USB socket is in the middle of the opening.
 - The screw hole next to the SD card slot (`Schraubloch_durch`) is 4 mm deep and ends in the chamber of the DF Player.
