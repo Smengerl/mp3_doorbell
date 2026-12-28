@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 1010" width="1460" height="1010" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="330" y="725" width="820" height="215" rx="14" fill="#e8f1fb" stroke="#1565c0" stroke-width="4" stroke-dasharray="14 8"/>
+<rect x="330" y="70" width="820" height="590" rx="14" fill="#e8f1fb" stroke="#1565c0" stroke-width="4" stroke-dasharray="14 8"/>
+<polyline points="190,190 330,190" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="190,240 330,240" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="380,190 590,190" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="380,240 590,240" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="470,240 470,252" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="540,190 540,128 820,128 820,215 880,215" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="150,340 150,390" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="150,340 330,340" fill="none" stroke="#e65100" stroke-width="2.5"/>
+<polyline points="150,390 330,390" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="380,340 590,340" fill="none" stroke="#e65100" stroke-width="2.5"/>
+<polyline points="380,390 420,390" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="420,390 420,402" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="330,490 150,490 150,500" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="330,540 150,540 150,530" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="150,530 134,503" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="380,490 590,490" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="380,540 420,540" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="420,540 420,552" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="760,300 880,300" fill="none" stroke="#37474f" stroke-width="2.5"/>
+<polyline points="760,350 880,350" fill="none" stroke="#37474f" stroke-width="2.5"/>
+<polyline points="880,450 840,450" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="840,450 840,462" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="1030,300 1100,300" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<polyline points="1150,300 1290,300" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<polyline points="1030,350 1100,350" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<polyline points="1150,350 1290,350" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<polyline points="150,800 150,860" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="150,800 330,800" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="150,860 330,860" fill="none" stroke="#e65100" stroke-width="2.5"/>
+<polyline points="380,800 560,800" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="380,860 474,860 474,876" fill="none" stroke="#e65100" stroke-width="2.5"/>
+<polyline points="474,912 474,924" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="508,888 760,888" fill="none" stroke="#e65100" stroke-width="2.5"/>
+<text x="30" y="42" font-size="24" text-anchor="start" fill="#212121" font-weight="bold">ESP doorbell I: SD card, DF Player</text>
+<text x="740.0" y="98" font-size="17" text-anchor="middle" fill="#1565c0" font-weight="bold">INSIDE THE CASE</text>
+<text x="165" y="98" font-size="17" text-anchor="middle" fill="#8d5a00" font-weight="bold">OUTSIDE THE CASE</text>
+<text x="1305" y="98" font-size="17" text-anchor="middle" fill="#8d5a00" font-weight="bold">OUTSIDE THE CASE</text>
+<rect x="330" y="164" width="50" height="402" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<text x="338" y="156" font-size="14" text-anchor="start" fill="#212121" font-weight="bold">J1 (top)</text>
+<circle cx="355.0" cy="190" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355.0" y="195" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">1</text>
+<text x="320" y="182" font-size="14" text-anchor="end" fill="#8d5a00" font-weight="bold">+5V</text>
+<circle cx="355.0" cy="240" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355.0" y="245" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">2</text>
+<text x="320" y="232" font-size="14" text-anchor="end" fill="#8d5a00" font-weight="bold">−</text>
+<circle cx="355.0" cy="340" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355.0" y="345" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">3</text>
+<text x="320" y="332" font-size="14" text-anchor="end" fill="#8d5a00" font-weight="bold">+LED</text>
+<circle cx="355.0" cy="390" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355.0" y="395" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">4</text>
+<text x="320" y="382" font-size="14" text-anchor="end" fill="#8d5a00" font-weight="bold">−</text>
+<circle cx="355.0" cy="490" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355.0" y="495" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">5</text>
+<text x="320" y="482" font-size="14" text-anchor="end" fill="#8d5a00" font-weight="bold">+Sw</text>
+<circle cx="355.0" cy="540" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355.0" y="545" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">6</text>
+<text x="320" y="532" font-size="14" text-anchor="end" fill="#8d5a00" font-weight="bold">−</text>
+<rect x="40" y="165" width="150" height="100" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="115" y="208" font-size="15" text-anchor="middle" fill="#212121" font-weight="bold">5V DC supply</text>
+<text x="115" y="230" font-size="13" text-anchor="middle" fill="#212121">(power supply or</text>
+<text x="115" y="247" font-size="13" text-anchor="middle" fill="#212121">any other)</text>
+<circle cx="470" cy="240" r="5" fill="#212121"/>
+<path d="M457,252 h26 M462,258 h16 M467,264 h6" stroke="#212121" stroke-width="2.5" fill="none"/>
+<circle cx="540" cy="190" r="5" fill="#c62828"/>
+<path d="M138,355.0 h24 l-12,20 z M138,375.0 h24" fill="#ffffff" stroke="#212121" stroke-width="2.2"/>
+<path d="M134,363.0 l-14,9 m6,-9 l-6,9 l9,1 M134,374.0 l-14,9 m6,-9 l-6,9 l9,1" fill="none" stroke="#212121" stroke-width="1.8"/>
+<text x="112" y="370.0" font-size="15" text-anchor="end" fill="#212121">Doorbell LED</text>
+<rect x="462.0" y="332.0" width="46" height="16" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="485" y="326" font-size="14" text-anchor="middle" fill="#212121">R1  330 Ω</text>
+<path d="M407,402 h26 M412,408 h16 M417,414 h6" stroke="#212121" stroke-width="2.5" fill="none"/>
+<circle cx="150" cy="500" r="5" fill="#212121"/>
+<circle cx="150" cy="530" r="5" fill="#212121"/>
+<text x="112" y="520" font-size="15" text-anchor="end" fill="#212121">Doorbell button</text>
+<path d="M407,552 h26 M412,558 h16 M417,564 h6" stroke="#212121" stroke-width="2.5" fill="none"/>
+<rect x="590" y="150" width="170" height="430" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="599" y="195" font-size="14" text-anchor="start" fill="#212121">5V / VIN</text>
+<text x="599" y="245" font-size="14" text-anchor="start" fill="#212121">GND</text>
+<text x="599" y="345" font-size="14" text-anchor="start" fill="#212121">GPIO32</text>
+<text x="599" y="495" font-size="14" text-anchor="start" fill="#212121">GPIO33</text>
+<text x="751" y="305" font-size="14" text-anchor="end" fill="#212121">GPIO26</text>
+<text x="751" y="355" font-size="14" text-anchor="end" fill="#212121">GPIO27</text>
+<text x="675.0" y="568" font-size="12" text-anchor="middle" fill="#212121" font-style="italic">GPIO33: internal pull-up</text>
+<text x="675" y="440" font-size="17" text-anchor="middle" fill="#212121" font-weight="bold">ESP32</text>
+<text x="675" y="460" font-size="14" text-anchor="middle" fill="#212121">Dev Module</text>
+<rect x="880" y="150" width="150" height="350" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="955.0" y="176" font-size="16" text-anchor="middle" fill="#212121" font-weight="bold">DF Player mini</text>
+<text x="889" y="220" font-size="14" text-anchor="start" fill="#212121">VCC</text>
+<text x="889" y="305" font-size="14" text-anchor="start" fill="#212121">RX</text>
+<text x="889" y="355" font-size="14" text-anchor="start" fill="#212121">TX</text>
+<text x="889" y="455" font-size="14" text-anchor="start" fill="#212121">GND</text>
+<text x="1021" y="305" font-size="14" text-anchor="end" fill="#212121">SPK1</text>
+<text x="1021" y="355" font-size="14" text-anchor="end" fill="#212121">SPK2</text>
+<text x="955.0" y="488" font-size="12" text-anchor="middle" fill="#212121" font-style="italic">micro SD card</text>
+<path d="M827,462 h26 M832,468 h16 M837,474 h6" stroke="#212121" stroke-width="2.5" fill="none"/>
+<rect x="1100" y="274" width="50" height="302" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<text x="1142" y="266" font-size="14" text-anchor="end" fill="#212121" font-weight="bold">J2 (bottom)</text>
+<circle cx="1125.0" cy="300" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="1125.0" y="305" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">1</text>
+<text x="1160" y="292" font-size="14" text-anchor="start" fill="#8d5a00" font-weight="bold">Spk1</text>
+<circle cx="1125.0" cy="350" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="1125.0" y="355" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">2</text>
+<text x="1160" y="342" font-size="14" text-anchor="start" fill="#8d5a00" font-weight="bold">Spk1</text>
+<circle cx="1125.0" cy="400" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="1125.0" y="405" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">3</text>
+<circle cx="1125.0" cy="450" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="1125.0" y="455" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">4</text>
+<circle cx="1125.0" cy="500" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="1125.0" y="505" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">5</text>
+<circle cx="1125.0" cy="550" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="1125.0" y="555" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">6</text>
+<path d="M1290,285 h26 v80 h-26 z M1316,300 l32,-28 v106 l-32,-28" fill="#ffffff" stroke="#212121" stroke-width="2.2"/>
+<text x="1320" y="408" font-size="15" text-anchor="middle" fill="#212121" font-weight="bold">Speaker 8 Ω</text>
+<text x="1162" y="480" font-size="14" text-anchor="start" fill="#212121" font-style="italic">3 to 6: free</text>
+<text x="30" y="704" font-size="19" text-anchor="start" fill="#212121" font-weight="bold">Alternative for R1: several LEDs, or a button with 5V lighting</text>
+<text x="740.0" y="753" font-size="17" text-anchor="middle" fill="#1565c0" font-weight="bold">INSIDE THE CASE</text>
+<text x="165" y="753" font-size="17" text-anchor="middle" fill="#8d5a00" font-weight="bold">OUTSIDE THE CASE</text>
+<rect x="330" y="774" width="50" height="112" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<text x="355" y="766" font-size="14" text-anchor="middle" fill="#212121" font-weight="bold">J1</text>
+<circle cx="355" cy="800" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355" y="805" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">3</text>
+<text x="320" y="792" font-size="14" text-anchor="end" fill="#8d5a00" font-weight="bold">+LED</text>
+<circle cx="355" cy="860" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355" y="865" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">4</text>
+<text x="320" y="852" font-size="14" text-anchor="end" fill="#8d5a00" font-weight="bold">−</text>
+<path d="M138,820.0 h24 l-12,20 z M138,840.0 h24" fill="#ffffff" stroke="#212121" stroke-width="2.2"/>
+<path d="M134,828.0 l-14,9 m6,-9 l-6,9 l9,1 M134,839.0 l-14,9 m6,-9 l-6,9 l9,1" fill="none" stroke="#212121" stroke-width="1.8"/>
+<text x="112" y="835.0" font-size="15" text-anchor="end" fill="#212121">LED 5V</text>
+<text x="30" y="890" font-size="13" text-anchor="start" fill="#212121" font-style="italic">A plain LED needs its own 330 Ω.</text>
+<text x="568" y="805" font-size="14" text-anchor="start" fill="#212121">+5V (terminal 1)</text>
+<circle cx="480" cy="888" r="26" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M488,873 v30 M488,882 L474,872 V860 M488,894 L474,904 V914 M488,888 H510" fill="none" stroke="#212121" stroke-width="2.4"/>
+<path d="M474,904 l4,-9 l6,7 z" fill="#212121"/>
+<path d="M461,924 h26 M466,930 h16 M471,936 h6" stroke="#212121" stroke-width="2.5" fill="none"/>
+<text x="520" y="922" font-size="14" text-anchor="start" fill="#212121">T1: NPN, for example BC337 (collector at the LED, emitter to ground)</text>
+<rect x="597.0" y="880.0" width="46" height="16" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="620" y="874" font-size="14" text-anchor="middle" fill="#212121">R2  1 kΩ</text>
+<text x="768" y="893" font-size="14" text-anchor="start" fill="#212121">GPIO32 of the ESP32</text>
+<text x="30" y="975" font-size="15" text-anchor="start" fill="#212121">Ground symbols are all connected with each other. Supply the ESP32 either through terminal 1 and 2 or through its USB socket, never through both at once.</text>
+</svg>
