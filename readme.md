@@ -145,8 +145,8 @@ You need six M3 × 5 mm screws with a pan or cylinder head per case. Do not use 
    - Screw terminals: into the shafts at both ends, screws towards the round holes, wire openings towards the slots.
    - SD card version: DF Player into the chamber behind the card slot.
    - Version without SD card: MAX98357A into the frame on the floor, onto the two pins.
-   - Power supply: the two USB-C sockets into the pockets in the front, the 5V module into the free space behind.
-2. Do the wiring, see [Electronics](#electronics). Test the doorbell with 5V before you close it.
+   - Power supply: the two USB-C sockets into the pockets in the front, the 5V module into the free space behind, its two AC pads towards the 230V screw terminal. Leave room for the [fuse and the varistor](#fuse-and-varistor).
+2. Do the wiring, see [Electronics](#electronics). For the power supply this includes the [fuse and the varistor](#fuse-and-varistor) on the 230V side. Test the doorbell with 5V before you close it.
 3. Secure all electronic components with hot glue.
 4. Attach the side wall to the case using the six screws. They cut their thread into the plastic: tighten them by hand only.
 5. Push the hook into its channel, mount the case on the DIN rail and secure it with the hook.
@@ -158,16 +158,24 @@ You need six M3 × 5 mm screws with a pan or cylinder head per case. Do not use 
 
 The pictures and animations show simplified parts without wires and hot glue. The labels are optional.
 
-**Warning:** The power supply works with 230V mains voltage. Never connect it to the mains while the case is open, and leave the mains connection to a qualified electrician.
+#### Fuse and varistor
 
-Requirements for connecting it:
+> [!WARNING]
+> **The power supply is not complete with the parts in the model and in the schematics: a fuse and a varistor on the 230V side are missing.** The 5V module is an open board with bare 230V solder pads. Add both parts before you connect it to the mains:
+>
+> | Part | Where | Why |
+> | --- | --- | --- |
+> | Fuse 0.5 A, 250 V AC, slow blow | in the live wire (L), in front of the module | disconnects a defective module. Can only be left out if your module has its own fuse: check its data sheet or the board |
+> | Varistor 10D561K | between L and N, behind the fuse | protects the module against voltage peaks from the mains, for example from lightning or switching |
+>
+> 230V mains voltage is life-threatening. Never connect the power supply to the mains while the case is open, and leave the mains connection to a qualified electrician.
 
-- **Circuit breaker:** the power supply is connected behind a circuit breaker, for example on the same DIN rail. The breaker protects the wires of the installation. It does not protect the small module: a B16 breaker carries 16 A all the time, the module needs far less than 0.1 A. A defective module can get very hot without tripping it.
-- **Fuse:** 0.5 A, 250 V AC, slow blow, in the live wire (L) in front of the module. It disconnects a defective module. Not needed if your module already has its own fuse, check the data sheet or the board.
-- **Varistor:** type 10D561K between L and N, behind the fuse. It protects the module against voltage peaks from the mains, for example from lightning or switching. A breaker does not do that. It is less important if there is a surge protective device in the distribution board.
+Also required for connecting it:
+
+- **Circuit breaker:** the power supply is connected behind a circuit breaker, for example on the same DIN rail. The breaker protects the wires of the installation. It does not replace the fuse: a B16 breaker carries 16 A all the time, the module needs far less than 0.1 A. A defective module can get very hot without tripping it. It does not replace the varistor either.
 - Keep the mains wires and the 5V wires apart inside the case and insulate all mains solder joints.
 
-The values for fuse and varistor come from the [data sheet of the Hi-Link PM series](https://static.chipdip.ru/lib/919/DOC012919592.pdf), which calls both the basic protection circuit. If the data sheet of your module gives other values, use those. The schematics do not show the two parts yet, see [issue 7](https://github.com/Smengerl/mp3_doorbell/issues/7).
+The values for fuse and varistor come from the [data sheet of the Hi-Link PM series](https://static.chipdip.ru/lib/919/DOC012919592.pdf), which calls both the basic protection circuit. If the data sheet of your module gives other values, use those. The schematics are corrected in [issue 7](https://github.com/Smengerl/mp3_doorbell/issues/7).
 
 
 ## Electronics
@@ -245,7 +253,9 @@ Make sure to establish the following connections within the housing between ESP,
 | Unit price | Quantity | Partname | Example | Notes |
 | ---------- | -------- | -------- | ------- | ----- |
 | 1 USD | 2 | 2 pin screw terminal | <a href="https://de.aliexpress.com/item/1005006642865467.html">AliExpress</a> | 5mm pitch |
-| 2 USD | 1 | 5V power supply module | | The former link is dead. The space in the case was checked with a module of 34 × 20 × 15 mm, for example Hi-Link HLK-PM01 |
+| 2 USD | 1 | 5V power supply module, 230V AC input, 5V 700 mA | <a href="https://de.aliexpress.com/item/1005005809977688.html">AliExpress</a> | Open board, 23.5 × 15.2 mm. Select the 5V 700 mA variant: 700 mA (3 W) in total for both USB-C sockets and the screw terminal. The 1000 mA variant has the same board size. The case also has room for an encapsulated module of up to 34 × 20 × 15 mm, for example Hi-Link HLK-PM01 |
+| | 1 | Fuse 0.5 A, 250 V AC, slow blow | | **Required**, see [Fuse and varistor](#fuse-and-varistor). With holder or wire leads |
+| | 1 | Varistor 10D561K | | **Required**, see [Fuse and varistor](#fuse-and-varistor) |
 | 1 USD | 2 | USB connector | <a href="https://de.aliexpress.com/item/1005005776162012.html">AliExpress</a> |  |
 
 
