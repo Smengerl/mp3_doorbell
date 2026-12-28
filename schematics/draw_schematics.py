@@ -189,7 +189,7 @@ def power_supply():
         s.box(1040, y - 22, 110, 84), s.text(1050, y + 5, 'VBUS', 14), s.text(1050, y + 45, 'GND', 14)
         s.add(f'<rect x="1126" y="{y-4}" width="24" height="48" rx="11" fill="#cfd8dc" stroke="{BLACK}" stroke-width="2"/>')
         s.text(1166, y + 16, f'USB-C socket {i+1}', 15, bold=True), s.text(1166, y + 34, '(front)', 13)
-    s.text(30, 700, 'F1 may only be left out if the module has its own fuse. The circuit breaker does not replace it.', 15)
+    s.text(30, 700, 'F1 is required: the module has no fuse of its own. The circuit breaker does not replace it.', 15)
     s.text(30, 724, '700 mA is the limit for everything connected together: both USB-C sockets and J2.', 15)
     s.text(30, 748, 'USB-C: CC1 and CC2 of each socket need 56 kΩ to VBUS each, on the socket board or added. Otherwise many devices do not charge with a USB-C to USB-C cable.', 15)
     s.text(30, 772, 'L and N are not marked at J1: the case has no polarity there. F1 belongs into the wire that you connect to L.', 15)

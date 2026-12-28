@@ -124,7 +124,7 @@ The pictures and animations show simplified parts without wires and hot glue.
 >
 > | Part | Where | Why |
 > | --- | --- | --- |
-> | Fuse 0.5 A, 250 V AC, slow blow | in the live wire (L), in front of the module | disconnects a defective module. Can only be left out if your module has its own fuse: check its data sheet or the board |
+> | Fuse 0.5 A, 250 V AC, slow blow | in the live wire (L), in front of the module | disconnects a defective module. **The linked 700 mA module has no fuse of its own.** Only leave it out with another module whose data sheet names a built-in fuse |
 > | Varistor 10D561K | between L and N, behind the fuse | protects the module against voltage peaks from the mains, for example from lightning or switching |
 >
 > 230V mains voltage is life-threatening. Never connect the power supply to the mains while the case is open, and leave the mains connection to a qualified electrician.
