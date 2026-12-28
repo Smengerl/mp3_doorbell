@@ -101,7 +101,7 @@ The STL files are already turned into print orientation: load them as they are (
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
 | `case.stl` | <img src="print/doorbell/rendering/case.png" width="200"/> | 1 | as loaded | 1 h 30 min | 27 g |
-| `Sidewall.stl` | <img src="print/shared_parts/rendering/Sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.6 g |
+| `Sidewall.stl` | <img src="print/shared_parts/rendering/Sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.5 g |
 | `hook.stl` | <img src="print/shared_parts/rendering/hook.png" width="200"/> | 1 | as loaded | 10 min | 1.1 g |
 | **Total** | | | | **1 h 55 min** | **34 g** |
 
@@ -109,7 +109,7 @@ The STL files are already turned into print orientation: load them as they are (
 
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
-| `case_no_sd.stl` | <img src="print/doorbell/rendering/case_no_sd.png" width="200"/> | 1 | as loaded | 1 h 26 min | 27 g |
+| `case_no_sd.stl` | <img src="print/doorbell/rendering/case_no_sd.png" width="200"/> | 1 | as loaded | 1 h 27 min | 27 g |
 
 **Doorbell labels, optional**
 
@@ -124,7 +124,7 @@ The STL files are already turned into print orientation: load them as they are (
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
 | `power_supply.stl` | <img src="print/power_supply/rendering/power_supply.png" width="200"/> | 1 | as loaded | 55 min | 19 g |
-| `Sidewall.stl` | <img src="print/shared_parts/rendering/Sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.6 g |
+| `Sidewall.stl` | <img src="print/shared_parts/rendering/Sidewall.png" width="200"/> | 1 | as loaded | 14 min | 5.5 g |
 | `hook.stl` | <img src="print/shared_parts/rendering/hook.png" width="200"/> | 1 | as loaded | 10 min | 1.1 g |
 | **Total** | | | | **1 h 19 min** | **26 g** |
 
@@ -138,7 +138,7 @@ The STL files are already turned into print orientation: load them as they are (
 
 ### Assembly
 
-You need six M3 × 5 mm screws with a pan or cylinder head per case. Do not use longer ones: next to the SD card slot the screw ends flush with the chamber of the DF Player.
+You need six countersunk screws M3 × 5 mm per case (DIN 965 or ISO 7046, head diameter up to 5.8 mm). They sit flush in the side wall, so the cases can stand side by side on the DIN rail without a gap. Do not use longer ones: next to the SD card slot the screw ends at the chamber of the DF Player.
 
 1. Put the electronics into the case:
    - ESP32: onto the four pins, USB socket towards the opening in the front.
@@ -148,8 +148,12 @@ You need six M3 × 5 mm screws with a pan or cylinder head per case. Do not use 
    - Power supply: the two USB-C sockets into the pockets in the front, the 5V module into the free space behind, its two AC pads towards the 230V screw terminal. Leave room for the [fuse and the varistor](#fuse-and-varistor).
 2. Do the wiring, see [Electronics](#electronics). For the power supply this includes the [fuse and the varistor](#fuse-and-varistor) on the 230V side. Test the doorbell with 5V before you close it.
 3. Secure all electronic components with hot glue.
-4. Attach the side wall to the case using the six screws. They cut their thread into the plastic: tighten them by hand only.
-5. Push the hook into its channel, mount the case on the DIN rail and secure it with the hook.
+4. Attach the side wall to the case using the six screws. They cut their thread into the plastic: tighten them by hand only, until the heads are flush.
+5. Push the labels into their pockets, if you use them.
+6. Mount the closed case on the DIN rail (35 × 7.5 mm), with the hook channel at the top:
+   - Tilt the top of the case towards you and hook the fixed nose at the bottom behind the lower edge of the rail.
+   - Swing the top towards the rail until the case snaps in.
+   - Push the hook from above into its channel until it stops at the rail. To remove the case, pull the hook out first.
 
 | Doorbell with SD card | Doorbell without SD card | 5V power supply |
 | :---: | :---: | :---: |
@@ -207,6 +211,7 @@ With the transistor the LED is connected to 5V instead of ground. The firmware s
 | 5 USD | 1 | ESP32 Dev Module | <a href="https://de.aliexpress.com/item/1005006336964908.html">AliExpress</a> | Case designed for WROOM USB-C type |
 | 2 USD | 1 | DF Player mini | <a href="https://de.aliexpress.com/item/1005006263283726.html">AliExpress</a> |  |
 | 1 USD | 2 | 6 pin screw terminal | <a href="https://de.aliexpress.com/item/1005006642865467.html">AliExpress</a> | 5mm pitch |
+| 1 USD | 6 | Countersunk screw M3 × 5 mm | | DIN 965 or ISO 7046, head diameter up to 5.8 mm. For the side wall, flush |
 | 3 USD | 1 | micro SD card | | Required to provide MP3 files. Check DF player specs to pick the right card, e.g. max capacity |
 | use your home installation | 1 | 8 Ohm Speaker | dismantle this one from <a href="https://de.aliexpress.com/item/33042023659.html?spm=a2g0o.order_list.order_list_main.478.499c5c5f3pOQDE&gatewayAdapt=glo2deu">AliExpress</a> | |
 | use your home installation | 1 | Doorbell button | <a href="https://de.aliexpress.com/item/1005004920346156.html">AliExpress</a> | consider using a button with 5V LED lighting, it needs a [transistor](#doorbell-led) |
@@ -231,6 +236,7 @@ Make sure to establish the following connections within the housing between ESP,
 | Unit price | Quantity | Partname | Example | Notes |
 | ---------- | -------- | -------- | ------- | ----- |
 | 5 USD | 1 | ESP32 Dev Module | <a href="https://de.aliexpress.com/item/1005006336964908.html">AliExpress</a> | Case designed for WROOM USB-C type |
+| 1 USD | 6 | Countersunk screw M3 × 5 mm | | DIN 965 or ISO 7046, head diameter up to 5.8 mm. For the side wall, flush |
 | 1 USD | 1 | MAX98357A I2S Amplifier | <a href="https://de.aliexpress.com/item/1005008814235354.html">AliExpress</a> | |
 | 1 USD | 2 | 6 pin screw terminal | <a href="https://de.aliexpress.com/item/1005006642865467.html">AliExpress</a> | 5mm pitch |
 | use your home installation | 1 | 8 Ohm Speaker | dismantle this one from <a href="https://de.aliexpress.com/item/33042023659.html?spm=a2g0o.order_list.order_list_main.478.499c5c5f3pOQDE&gatewayAdapt=glo2deu">AliExpress</a> | |
@@ -256,6 +262,7 @@ Make sure to establish the following connections within the housing between ESP,
 | 2 USD | 1 | 5V power supply module, 230V AC input, 5V 700 mA | <a href="https://de.aliexpress.com/item/1005005809977688.html">AliExpress</a> | Open board, 23.5 × 15.2 mm. Select the 5V 700 mA variant: 700 mA (3 W) in total for both USB-C sockets and the screw terminal. The 1000 mA variant has the same board size. The case also has room for an encapsulated module of up to 34 × 20 × 15 mm, for example Hi-Link HLK-PM01 |
 | | 1 | Fuse 0.5 A, 250 V AC, slow blow | | **Required**, see [Fuse and varistor](#fuse-and-varistor). With holder or wire leads |
 | | 1 | Varistor 10D561K | | **Required**, see [Fuse and varistor](#fuse-and-varistor) |
+| 1 USD | 6 | Countersunk screw M3 × 5 mm | | DIN 965 or ISO 7046, head diameter up to 5.8 mm. For the side wall, flush |
 | 1 USD | 2 | USB connector | <a href="https://de.aliexpress.com/item/1005005776162012.html">AliExpress</a> |  |
 
 

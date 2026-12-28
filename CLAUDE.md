@@ -43,7 +43,7 @@ cp $T/esp/png/{case,case_no_sd,Label,Label_Top,Label_Bottom}.png $T/esp/renderin
 ### Settings in the Fusion designs
 
 - `DIN_Rail_Mount_ESP_SD` links `DIN_Rail_Mount_USB` for the side wall. After saving the power supply, update the link and hide
-  everything but `Sidewall` in it.
+  everything but `Sidewall` in it. A new part also has to be hidden in each named view.
 - `case` = `case_base` + `Variant_SD`, `case_no_sd` = `case_base` + `Variant_noSD`. Change the three source parts. They are
   excluded from print.
 - `hook` is a solid rebuilt from the old mesh with the same corner points. The mesh is still in the designs, hidden. `_hook` in
@@ -55,6 +55,12 @@ cp $T/esp/png/{case,case_no_sd,Label,Label_Top,Label_Bottom}.png $T/esp/renderin
   (12 x 14.6 mm), heights and small components.
 - The ESP32 sits 1.1 mm in front of the end of its four posts, so that its USB socket is in the middle of the opening.
 - The screw hole next to the SD card slot (`Schraubloch_durch`) is 4 mm deep and ends in the chamber of the DF Player.
+- Six countersunk screws M3x5 hold the side wall. The countersink is split: `Senkung_Deckplatte` in `Sidewall` (6 mm at the surface)
+  and `Senkung_Dom` in `power_supply` and `case_base` (5 mm). The screws must stay flush, the cases stand side by side on the rail.
+- `_DIN rail TS35` (35 x 7.5 x 1 mm) is only for the pictures. Two slider joints in both designs: `Sicherungsstift gleitet` (hook,
+  -32 to 0 mm) and `Hutschiene gleitet` (rail, -20 to 20 mm). Set them back to 0 before saving.
+- At 0 the hook touches the web of the rail, 1.7 mm before its own stop in the case.
+- Installed position: up is the -X direction, the hook is at the top and the fixed nose at the bottom.
 - The outer holes of `Label_Top` and `Label_Bottom` are open to the edge on purpose: a closed wall would be only 0.2 mm, and
   the pocket in the case leaves no room for a longer label.
 - Material `PETG` for all printed parts. A new material also resets the colour.
@@ -71,7 +77,7 @@ cp $T/esp/png/{case,case_no_sd,Label,Label_Top,Label_Bottom}.png $T/esp/renderin
 
 ## Assembly animations
 
-The three GIFs (13 s, 800 x 600) are storyboards of the designs, published as a video and converted. They follow the assembly
+The three GIFs (18 s, 800 x 600) are storyboards of the designs, published as a video and converted. They follow the assembly
 steps in the README: if a step changes there, change the storyboards too.
 
 1. Open the design, switch to the workspace *Animation* and activate the storyboard (see the table at the top).
