@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 800" width="1460" height="800" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="330" y="70" width="820" height="590" rx="14" fill="#e8f1fb" stroke="#1565c0" stroke-width="4" stroke-dasharray="14 8"/>
+<polyline points="60,250 330,250" fill="none" stroke="#6d4c41" stroke-width="2.5"/>
+<polyline points="60,400 330,400" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<polyline points="380,250 690,250" fill="none" stroke="#6d4c41" stroke-width="2.5"/>
+<polyline points="380,400 690,400" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<polyline points="425,250 495,250" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="580,250 580,400" fill="none" stroke="#212121" stroke-width="2.5"/>
+<rect x="395" y="185" width="285" height="265" rx="4" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 5"/>
+<polyline points="840,300 1100,300" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="840,350 1100,350" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="1150,300 1250,300" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="1150,350 1250,350" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="880,300 880,470 1040,470" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="920,350 920,510 1040,510" fill="none" stroke="#212121" stroke-width="2.5"/>
+<polyline points="880,470 880,570 1040,570" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polyline points="920,510 920,610 1040,610" fill="none" stroke="#212121" stroke-width="2.5"/>
+<text x="30" y="42" font-size="24" text-anchor="start" fill="#212121" font-weight="bold">5V power supply</text>
+<text x="740.0" y="98" font-size="17" text-anchor="middle" fill="#1565c0" font-weight="bold">INSIDE THE CASE</text>
+<text x="165" y="98" font-size="17" text-anchor="middle" fill="#8d5a00" font-weight="bold">OUTSIDE THE CASE</text>
+<text x="1305" y="98" font-size="17" text-anchor="middle" fill="#8d5a00" font-weight="bold">OUTSIDE THE CASE</text>
+<text x="52" y="255" font-size="17" text-anchor="end" fill="#6d4c41" font-weight="bold">L</text>
+<text x="52" y="405" font-size="17" text-anchor="end" fill="#1565c0" font-weight="bold">N</text>
+<text x="60" y="330" font-size="17" text-anchor="start" fill="#212121" font-weight="bold">230V AC</text>
+<rect x="130" y="226" width="110" height="48" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="185" y="247" font-size="14" text-anchor="middle" fill="#212121" font-weight="bold">Circuit</text>
+<text x="185" y="264" font-size="14" text-anchor="middle" fill="#212121" font-weight="bold">breaker</text>
+<text x="185" y="294" font-size="13" text-anchor="middle" fill="#212121" font-style="italic">in the distribution box</text>
+<rect x="330" y="224" width="50" height="202" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<text x="338" y="216" font-size="14" text-anchor="start" fill="#212121" font-weight="bold">J1 (top)</text>
+<circle cx="355.0" cy="250" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355.0" y="255" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">1</text>
+<circle cx="355.0" cy="400" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="355.0" y="405" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">2</text>
+<rect x="425" y="238" width="70" height="24" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M425,250 h70" stroke="#212121" stroke-width="2"/>
+<text x="460" y="210" font-size="14" text-anchor="middle" fill="#212121" font-weight="bold">F1  0.5 A, 250V AC</text>
+<text x="460" y="228" font-size="14" text-anchor="middle" fill="#212121">slow blow</text>
+<circle cx="580" cy="250" r="5" fill="#212121"/>
+<circle cx="580" cy="400" r="5" fill="#212121"/>
+<rect x="570" y="300" width="20" height="50" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<path d="M556,358 h10 L594,292" fill="none" stroke="#212121" stroke-width="2"/>
+<text x="562" y="322" font-size="14" text-anchor="end" fill="#212121" font-weight="bold">RV1</text>
+<text x="552" y="340" font-size="14" text-anchor="end" fill="#212121">10D561K</text>
+<rect x="690" y="170" width="150" height="280" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="765.0" y="196" font-size="16" text-anchor="middle" fill="#212121" font-weight="bold">5V module</text>
+<text x="765.0" y="215" font-size="13" text-anchor="middle" fill="#212121">230V AC to 5V DC</text>
+<text x="765.0" y="234" font-size="13" text-anchor="middle" fill="#212121">700 mA</text>
+<text x="699" y="255" font-size="14" text-anchor="start" fill="#212121">AC</text>
+<text x="699" y="405" font-size="14" text-anchor="start" fill="#212121">AC</text>
+<text x="831" y="305" font-size="14" text-anchor="end" fill="#212121">+5V</text>
+<text x="831" y="355" font-size="14" text-anchor="end" fill="#212121">GND</text>
+<path d="M765,275 V435" stroke="#c62828" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="405" y="478" font-size="14" text-anchor="start" fill="#c62828" font-weight="bold">Mains voltage: keep apart from the</text>
+<text x="405" y="496" font-size="14" text-anchor="start" fill="#c62828" font-weight="bold">5V wires, insulate all solder joints</text>
+<rect x="1100" y="274" width="50" height="102" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<text x="1142" y="266" font-size="14" text-anchor="end" fill="#212121" font-weight="bold">J2 (bottom)</text>
+<circle cx="1125.0" cy="300" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="1125.0" y="305" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">1</text>
+<text x="1160" y="292" font-size="14" text-anchor="start" fill="#8d5a00" font-weight="bold">+5V</text>
+<circle cx="1125.0" cy="350" r="11" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="1125.0" y="355" font-size="13" text-anchor="middle" fill="#212121" font-weight="bold">2</text>
+<text x="1160" y="342" font-size="14" text-anchor="start" fill="#8d5a00" font-weight="bold">−</text>
+<rect x="1250" y="275" width="160" height="100" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="1330" y="320" font-size="14" text-anchor="middle" fill="#212121" font-weight="bold">Doorbell or other</text>
+<text x="1330" y="338" font-size="14" text-anchor="middle" fill="#212121" font-weight="bold">5V device</text>
+<circle cx="880" cy="300" r="5" fill="#c62828"/>
+<circle cx="920" cy="350" r="5" fill="#212121"/>
+<rect x="1040" y="448" width="110" height="84" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="1050" y="475" font-size="14" text-anchor="start" fill="#212121">VBUS</text>
+<text x="1050" y="515" font-size="14" text-anchor="start" fill="#212121">GND</text>
+<rect x="1126" y="466" width="24" height="48" rx="11" fill="#cfd8dc" stroke="#212121" stroke-width="2"/>
+<text x="1166" y="486" font-size="15" text-anchor="start" fill="#212121" font-weight="bold">USB-C socket 1</text>
+<text x="1166" y="504" font-size="13" text-anchor="start" fill="#212121">(front)</text>
+<circle cx="880" cy="470" r="5" fill="#c62828"/>
+<circle cx="920" cy="510" r="5" fill="#212121"/>
+<rect x="1040" y="548" width="110" height="84" rx="4" fill="#ffffff" stroke="#212121" stroke-width="2"/>
+<text x="1050" y="575" font-size="14" text-anchor="start" fill="#212121">VBUS</text>
+<text x="1050" y="615" font-size="14" text-anchor="start" fill="#212121">GND</text>
+<rect x="1126" y="566" width="24" height="48" rx="11" fill="#cfd8dc" stroke="#212121" stroke-width="2"/>
+<text x="1166" y="586" font-size="15" text-anchor="start" fill="#212121" font-weight="bold">USB-C socket 2</text>
+<text x="1166" y="604" font-size="13" text-anchor="start" fill="#212121">(front)</text>
+<text x="30" y="700" font-size="15" text-anchor="start" fill="#212121">F1 may only be left out if the module has its own fuse. The circuit breaker does not replace it.</text>
+<text x="30" y="724" font-size="15" text-anchor="start" fill="#212121">700 mA is the limit for everything connected together: both USB-C sockets and J2.</text>
+<text x="30" y="748" font-size="15" text-anchor="start" fill="#212121">USB-C: CC1 and CC2 of each socket need 56 kΩ to VBUS each, on the socket board or added. Otherwise many devices do not charge with a USB-C to USB-C cable.</text>
+<text x="30" y="772" font-size="15" text-anchor="start" fill="#212121">L and N are not marked at J1: the case has no polarity there. F1 belongs into the wire that you connect to L.</text>
+</svg>
