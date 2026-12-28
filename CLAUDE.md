@@ -7,7 +7,9 @@
 | `print/doorbell`: `case`, `case_no_sd`, `Label`, `Label_Top`, `Label_Bottom` (STL and picture) and the renderings | Fusion design `DIN_Rail_Mount_ESP_SD`, [AutoExporter](#exporting-the-print-files) |
 | `print/power_supply`: all STL files, pictures and renderings | Fusion design `DIN_Rail_Mount_USB`, AutoExporter |
 | `print/shared_parts`: `Sidewall`, `hook` | Fusion design `DIN_Rail_Mount_USB`, AutoExporter |
-| `print/doorbell/doorbell.f3z`, `print/power_supply/power_supply.f3d` | Fusion archives, exported by hand. They are older than the current designs: renew them after a change |
+| `print/doorbell/doorbell_assembly.gif`, `doorbell_no_sd_assembly.gif` | Fusion design `DIN_Rail_Mount_ESP_SD`, storyboards `Montage_SD` and `Montage_no_SD`, [video](#assembly-animations) |
+| `print/power_supply/power_supply_assembly.gif` | Fusion design `DIN_Rail_Mount_USB`, storyboard `Montage`, [video](#assembly-animations) |
+| `print/doorbell/doorbell.f3z`, `print/power_supply/power_supply.f3d` | Fusion archives of the two designs, [by hand](#fusion-archives). Renew them after a change |
 | `schematics` | Fritzing |
 
 ## Exporting the print files
@@ -65,3 +67,26 @@ cp $T/esp/png/{case,case_no_sd,Label,Label_Top,Label_Bottom}.png $T/esp/renderin
 - An STL can differ only in the order of its triangles: that is not a change.
 - If an STL changed, slice it again and update weight and print time in `readme.md`.
 - The designs are kept read-only (limit of 10 editable documents). If you unlock one for a change, save and lock it again.
+
+## Assembly animations
+
+The three GIFs (13 s, 800 x 600) are storyboards of the designs, published as a video and converted. They follow the assembly
+steps in the README: if a step changes there, change the storyboards too.
+
+1. Open the design, switch to the workspace *Animation* and activate the storyboard (see the table at the top).
+2. Switch view recording **on** (*View*), otherwise the video ignores the camera moves. While it is on, do not zoom, pan or
+   orbit: each move is recorded.
+3. *Publish > Publish Video*: current storyboard, 800 x 600. Save as MP4 on the computer, outside this repository.
+4. Convert it from the root of this repository, for example `doorbell.mp4`:
+
+   ```bash
+   ffmpeg -y -i doorbell.mp4 -vf "fps=10,split[a][b];[a]palettegen=max_colors=64:stats_mode=full[p];[b][p]paletteuse=dither=none:diff_mode=rectangle" -loop 0 print/doorbell/doorbell_assembly.gif
+   ```
+
+5. Close the design without saving.
+
+## Fusion archives
+
+Save the design first, wait until the upload is finished, then *File > Export* on the computer. `DIN_Rail_Mount_ESP_SD` links the
+power supply design and becomes a *f3z*, `DIN_Rail_Mount_USB` has no links and becomes a *f3d*. Do not switch to another design
+until the file is there.

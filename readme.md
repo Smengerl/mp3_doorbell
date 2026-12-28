@@ -154,8 +154,9 @@ You need six M3 × 5 mm screws with a pan or cylinder head per case. Do not use 
 | Doorbell with SD card | Doorbell without SD card | 5V power supply |
 | :---: | :---: | :---: |
 | <img src="./print/doorbell/rendering/doorbell_open.png" width="280" alt="Doorbell with ESP32, DF Player and screw terminals"> | <img src="./print/doorbell/rendering/doorbell_no_sd_open.png" width="280" alt="Doorbell with ESP32, MAX98357A and screw terminals"> | <img src="./print/power_supply/rendering/power_supply_open.png" width="280" alt="Power supply with 5V module, USB-C sockets and screw terminals"> |
+| <img src="./print/doorbell/doorbell_assembly.gif" width="280" alt="Assembly animation of the doorbell with SD card"> | <img src="./print/doorbell/doorbell_no_sd_assembly.gif" width="280" alt="Assembly animation of the doorbell without SD card"> | <img src="./print/power_supply/power_supply_assembly.gif" width="280" alt="Assembly animation of the 5V power supply"> |
 
-The pictures show simplified parts without wires.
+The pictures and animations show simplified parts without wires and hot glue. The labels are optional.
 
 **Warning:** The power supply works with 230V mains voltage. Never connect it to the mains while the case is open, and leave the mains connection to a qualified electrician. The schematic has no protection on the mains side yet, see [issue 7](https://github.com/Smengerl/mp3_doorbell/issues/7).
 
