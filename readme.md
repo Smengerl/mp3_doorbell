@@ -158,7 +158,11 @@ You need six M3 × 5 mm screws with a pan or cylinder head per case. Do not use 
 
 The pictures and animations show simplified parts without wires and hot glue. The labels are optional.
 
-**Warning:** The power supply works with 230V mains voltage. Never connect it to the mains while the case is open, and leave the mains connection to a qualified electrician. The schematic has no protection on the mains side yet, see [issue 7](https://github.com/Smengerl/mp3_doorbell/issues/7).
+**Warning:** The power supply works with 230V mains voltage. Never connect it to the mains while the case is open, and leave the mains connection to a qualified electrician. Also:
+
+- Put a fuse into the live wire (L) in front of the module, and a varistor between L and N behind the fuse. Take the values from the data sheet of your module.
+- Keep the mains wires and the 5V wires apart inside the case and insulate all mains solder joints.
+- The schematics do not show the fuse and the varistor yet, see [issue 7](https://github.com/Smengerl/mp3_doorbell/issues/7).
 
 
 ## Electronics
@@ -169,7 +173,18 @@ All external connection are done via the screw connectors:
 - Power supply is 5V DC and can be optionally build using the parts described herein (Be cautious, this is dangerous mains voltage! Print this enclosure in PETG, not PLA, which softens with heat.). If you want to be on the safe side, buy a suitable standard DIN rail power supply from the shelf. Do not use your old fashioned bell transformer as this is AC!
 - Can be connected directly to a single 8 Ohm speaker for output. No further amp required, also no resistors for volume regulation as output volume is controlled via SW.
 - The bell button is a simple closing contact to ground with internal pullup.
-- Optionally, an LED can be attached via GPIO output connected to ground, e.g. to light up the bell button at night. Please note that this is directly connected to GPIO of the ESP, so 5V don't draw too much current (should be sufficient for up to 4 standard LEDs though)!
+- Optionally, one LED can be attached to GPIO32, e.g. to light up the bell button at night. See [Doorbell LED](#doorbell-led) for the resistor it needs.
+
+### Doorbell LED
+
+GPIO32 delivers 3.3V and only a small current. Never connect an LED without a series resistor.
+
+| What you connect | How |
+| --- | --- |
+| One plain LED | GPIO32 --> 330 Ohm --> LED --> GND. A red, yellow or green LED (about 2V) then draws about 4 mA. White and blue LEDs need about 3V and stay dim on 3.3V: use the transistor |
+| Several LEDs, or a button with 5V lighting (resistor built in) | 5V --> LED (each plain LED with its own 330 Ohm) --> collector of an NPN transistor, for example BC337. Emitter to GND, GPIO32 --> 1 kOhm --> base |
+
+With the transistor the LED is connected to 5V instead of ground. The firmware stays the same. The schematics below do not show the resistor and the transistor yet, see [issue 6](https://github.com/Smengerl/mp3_doorbell/issues/6).
 
 
 ### ESP doorbell I (SD card support)
@@ -181,7 +196,7 @@ All external connection are done via the screw connectors:
 | 1 USD | 2 | 6 pin screw terminal | <a href="https://de.aliexpress.com/item/1005006642865467.html">AliExpress</a> | 5mm pitch |
 | 3 USD | 1 | micro SD card | | Required to provide MP3 files. Check DF player specs to pick the right card, e.g. max capacity |
 | use your home installation | 1 | 8 Ohm Speaker | dismantle this one from <a href="https://de.aliexpress.com/item/33042023659.html?spm=a2g0o.order_list.order_list_main.478.499c5c5f3pOQDE&gatewayAdapt=glo2deu">AliExpress</a> | |
-| use your home installation | 1 | Doorbell button | <a href="https://de.aliexpress.com/item/1005004920346156.html">AliExpress</a> | consider using button including 5V LED lighting |
+| use your home installation | 1 | Doorbell button | <a href="https://de.aliexpress.com/item/1005004920346156.html">AliExpress</a> | consider using a button with 5V LED lighting, it needs a [transistor](#doorbell-led) |
 
 ESP doorbell I (SD card/DF player):
 Make sure to establish the following connections within the housing between ESP, DF Player and terminals:
@@ -189,7 +204,7 @@ Make sure to establish the following connections within the housing between ESP,
 - ESP GPIO27 RX (Pin 16) --> DF Player TX (Pin 3)
 - DF Player Spk1+Spk2 --> Speaker 8 Ohm
 - ESP GPIO33 (internal pullup) --> Doorbell button
-- ESP GPIO32 --> Doorbell LED
+- ESP GPIO32 --> series resistor --> Doorbell LED (see [Doorbell LED](#doorbell-led))
 - 5V and GND from screw terminal to DF player and ESP
 - Consider connecting ground to two more screw terminals to be used for the LED and the button
 
@@ -206,7 +221,7 @@ Make sure to establish the following connections within the housing between ESP,
 | 1 USD | 1 | MAX98357A I2S Amplifier | <a href="https://de.aliexpress.com/item/1005008814235354.html">AliExpress</a> | |
 | 1 USD | 2 | 6 pin screw terminal | <a href="https://de.aliexpress.com/item/1005006642865467.html">AliExpress</a> | 5mm pitch |
 | use your home installation | 1 | 8 Ohm Speaker | dismantle this one from <a href="https://de.aliexpress.com/item/33042023659.html?spm=a2g0o.order_list.order_list_main.478.499c5c5f3pOQDE&gatewayAdapt=glo2deu">AliExpress</a> | |
-| use your home installation | 1 | Doorbell button | <a href="https://de.aliexpress.com/item/1005004920346156.html">AliExpress</a> | consider using button including 5V LED lighting |
+| use your home installation | 1 | Doorbell button | <a href="https://de.aliexpress.com/item/1005004920346156.html">AliExpress</a> | consider using a button with 5V LED lighting, it needs a [transistor](#doorbell-led) |
 
 Make sure to establish the following connections within the housing between ESP, I2S amplifier and terminals:
 - GPIO26 --> I2S Amp LRCLK 
@@ -214,7 +229,7 @@ Make sure to establish the following connections within the housing between ESP,
 - GPIO25 --> I2S Amp DATA 
 - I2S Amp Spk1+Spk2 --> Speaker 8 Ohm
 - ESP GPIO33 (internal pullup) --> Doorbell button
-- ESP GPIO32 --> Doorbell LED
+- ESP GPIO32 --> series resistor --> Doorbell LED (see [Doorbell LED](#doorbell-led))
 - 5V and GND from screw terminal to I2S Amp and ESP
 - Consider connecting ground to two more screw terminals to be used for the LED and the button
 
