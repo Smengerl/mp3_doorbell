@@ -81,7 +81,7 @@
 <rect x="1126" y="566" width="24" height="48" rx="11" fill="#cfd8dc" stroke="#212121" stroke-width="2"/>
 <text x="1166" y="586" font-size="15" text-anchor="start" fill="#212121" font-weight="bold">USB-C socket 2</text>
 <text x="1166" y="604" font-size="13" text-anchor="start" fill="#212121">(front)</text>
-<text x="30" y="700" font-size="15" text-anchor="start" fill="#212121">F1 may only be left out if the module has its own fuse. The circuit breaker does not replace it.</text>
+<text x="30" y="700" font-size="15" text-anchor="start" fill="#212121">F1 is required: the module has no fuse of its own. The circuit breaker does not replace it.</text>
 <text x="30" y="724" font-size="15" text-anchor="start" fill="#212121">700 mA is the limit for everything connected together: both USB-C sockets and J2.</text>
 <text x="30" y="748" font-size="15" text-anchor="start" fill="#212121">USB-C: CC1 and CC2 of each socket need 56 kΩ to VBUS each, on the socket board or added. Otherwise many devices do not charge with a USB-C to USB-C cable.</text>
 <text x="30" y="772" font-size="15" text-anchor="start" fill="#212121">L and N are not marked at J1: the case has no polarity there. F1 belongs into the wire that you connect to L.</text>
